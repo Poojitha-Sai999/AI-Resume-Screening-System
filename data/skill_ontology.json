@@ -1,0 +1,11 @@
+{
+  "python": ["python3", "py"],
+  "machine learning": ["ml", "predictive modeling"],
+  "deep learning": ["dl", "neural networks"],
+  "nlp": ["natural language processing", "text mining"],
+  "sql": ["mysql", "postgresql"],
+  "git": ["github", "gitlab"],
+  "tensorflow": ["tf"],
+  "pytorch": ["torch"],
+  "data analysis": ["pandas", "numpy", "excel"]
+}
